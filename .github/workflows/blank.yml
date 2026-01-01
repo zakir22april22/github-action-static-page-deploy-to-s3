@@ -1,0 +1,10 @@
+name: Deploy HTML to s3
+on: push
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout the code
+        uses: actions/checkout@v6
+        
+        
